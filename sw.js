@@ -1,4 +1,4 @@
-const CACHE='rf-guide-v89';
+const CACHE='rf-guide-v90';
 const FILES=[
   '/rf-lab-guide/index.html',
   '/rf-lab-guide/foundation.html',
